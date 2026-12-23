@@ -10,4 +10,4 @@
 
 ## 本地 / 远程
 
-本地 git 仓库；远程：GitHub `xiaoliang2021/mini-agent-demo`（私有）。
+本地 git 仓库；远程：GitHub `xiaoliang2021/mini-agent-demo`（公开）。
